@@ -5,6 +5,8 @@ Pokemon trainer can also catch wild pokemons to catch them all. He can also trai
 
 User, which is not registered as a pokemon trainer has the role of a spectator and he can see the results of battles and how trainers are doing in their mission to catch them all.
 
+User with the administrator rights gains access to blocking (banning) people from logging into the application.
+
 ## Fight system
 When one pokemon fights another, the app will multiply attacking pokemon level by coefficient, which is determined by attacking and defending pokemons' types (if one type is strong against another 0.2 is added to coefficient). Then fight system compares final score of pokemons or all trainers' pokemons (if fighting for a gym). Trainer or pokemon with higher score is a winner of fight.
 

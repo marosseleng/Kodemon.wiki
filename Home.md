@@ -30,12 +30,12 @@ When one Pokemon fights another, the app will multiply attacking Pokemon level b
 #####Trainers can go visit grass to find and catch wild Pokemon
 ---
 ![Trainers can go visit grass to find and catch wild pokemon](http://i.imgur.com/UFAEb8m.png)
-#####Trainers can always check all their Pokemons on their profile page
+#####Trainers can always check all caught Pokemons on their profile page
 ---
-![Trainers can always check all their Pokemons on their profile page](http://i.imgur.com/G9OohZv.png)
-#####Trainers can also swap the order of their Pokemon or pick different 6 active ones
+![Trainers can always check all caught Pokemons on their profile page](http://i.imgur.com/G9OohZv.png)
+#####Trainers can swap the order of their Pokemon or pick different 6 active ones
 ---
-![Trainers can also swap the order of their Pokemon or pick different 6 active ones](http://i.imgur.com/F42PPcS.png)
+![Trainers can swap the order of their Pokemon or pick different 6 active ones](http://i.imgur.com/F42PPcS.png)
 #####When ready, trainers can go fight a gym
 ---
 ![When ready, trainers can go fight a gym](http://i.imgur.com/EuUjGEp.png)

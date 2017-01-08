@@ -18,9 +18,9 @@ When one Pokemon fights another, the app will multiply attacking Pokemon level b
 #####The register page where new trainers can sign up
 ---
 ![The register page, where new trainers can sign up](http://i.imgur.com/OWFQXrI.png)
-#####The login page where user can use his name and password
+#####The login page where a user can use his name and password
 ---
-![The login page where user can use his name and password](http://i.imgur.com/Ls1ikBD.png)
+![The login page where a user can use his name and password](http://i.imgur.com/Ls1ikBD.png)
 #####After logging in, users get redirected to their personal information page
 ---
 ![After logging in, users get redirected to their personal information page](http://i.imgur.com/2qsZVS8.png)
@@ -30,9 +30,12 @@ When one Pokemon fights another, the app will multiply attacking Pokemon level b
 #####Trainers can go visit grass to find and catch wild Pokemon
 ---
 ![Trainers can go visit grass to find and catch wild pokemon](http://i.imgur.com/UFAEb8m.png)
-#####Trainers can check their Pokemons on their profile page and pick the ones they want to use
+#####Trainers can always check all their Pokemons on their profile page
 ---
-![Trainers can check their Pokemons on their profile page and pick the ones they want to use](http://i.imgur.com/F42PPcS.png)
+![Trainers can always check all their Pokemons on their profile page](http://i.imgur.com/G9OohZv.png)
+#####Trainers can also swap the order of their Pokemon or pick different 6 active ones
+---
+![Trainers can also swap the order of their Pokemon or pick different 6 active ones](http://i.imgur.com/F42PPcS.png)
 #####When ready, trainers can go fight a gym
 ---
 ![When ready, trainers can go fight a gym](http://i.imgur.com/EuUjGEp.png)

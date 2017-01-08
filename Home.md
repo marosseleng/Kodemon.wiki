@@ -27,9 +27,9 @@ When one Pokemon fights another, the app will multiply attacking Pokemon level b
 #####Users can open other trainers' personal pages when opening the "Trainers" tab
 ---
 ![Users can open other trainers' personal pages by opening the "Trainers" tab](http://i.imgur.com/RERfKCf.png)
-#####Trainers can go visit grass to find and catch wild Pokemon
+#####Trainers can go visit grass to find and catch wild Pokemon or level up their active ones
 ---
-![Trainers can go visit grass to find and catch wild pokemon](http://i.imgur.com/UFAEb8m.png)
+![Trainers can go visit grass to find and catch wild Pokemon or level up their active ones](http://i.imgur.com/lUIvxOQ.png)
 #####Trainers can always check all caught Pokemons on their profile page
 ---
 ![Trainers can always check all caught Pokemons on their profile page](http://i.imgur.com/G9OohZv.png)
